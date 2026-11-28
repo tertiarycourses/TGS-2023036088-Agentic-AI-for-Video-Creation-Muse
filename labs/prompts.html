@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Every prompt — Agentic AI for Video Creation</title><style>
+:root{--ink:#21201C;--muted:#6B6862;--accent:#D97757;--teal:#2F7F7A;
+--cream:#FAF9F5;--card:#fff;--rule:#E5E1D8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,
+"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);
+line-height:1.5}main{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 10px}
+.sub{color:var(--muted);margin:0 0 18px}.card{background:var(--card);
+border:1px solid var(--rule);border-radius:12px;padding:16px 18px;
+margin:14px 0}.row{display:flex;gap:10px;align-items:center;
+justify-content:space-between;flex-wrap:wrap}.label{font-weight:700}
+pre{white-space:pre-wrap;background:#F4F1EA;border-radius:8px;padding:12px;
+font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;margin:10px 0 0}
+mark{background:#FDE7C8;border-radius:3px;padding:0 2px}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:8px;
+padding:9px 14px;cursor:pointer;background:var(--accent);color:#fff;
+text-decoration:none;display:inline-block}.btn.alt{background:var(--teal)}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+button:focus-visible,.btn:focus-visible{outline:3px solid #1f6feb;
+outline-offset:2px}.toast{position:fixed;bottom:18px;left:50%;
+transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px
+16px;border-radius:8px;opacity:0;transition:opacity .2s}.toast.show{
+opacity:1}ol li,ul li{margin:4px 0}table{border-collapse:collapse;
+width:100%}td,th{border-bottom:1px solid var(--rule);padding:8px;
+text-align:left;vertical-align:top}.tag{font-size:13px;color:var(--teal);
+font-weight:600}
+</style></head><body><main><p><a class="btn ghost" href="index.html">← Labs home</a> <a class="btn alt" href="instruction.pdf">instruction.pdf</a> <a class="btn" href="https://muse.ai/" target="_blank" rel="noopener">Open Muse</a></p><h1>Every Prompt, One Click — Agentic AI for Video Creation</h1><p class="sub">TGS-2023036088 · Meta Muse edition · v7.0. Change only the <mark>[HIGHLIGHTED]</mark> words, Copy, paste into the episode's Muse side chat.</p><section class="card"><h2 style="margin-top:0">The eight skills</h2><p>Attach kopi-coins-skills.zip in your side chat and ask Muse to unzip it into ~/workspace/custom-skills/ (Lab 1, Prompt B). kopi-compliance-review.zip follows in Lab 6.</p><p><a class="btn" href="skills/kopi-coins-skills.zip" download>kopi-coins-skills.zip</a> <a class="btn ghost" href="skills/storytelling.zip" download>storytelling.zip</a> <a class="btn ghost" href="skills/muse-reference-sheets.zip" download>muse-reference-sheets.zip</a> <a class="btn ghost" href="skills/storyboard.zip" download>storyboard.zip</a> <a class="btn ghost" href="skills/video-script.zip" download>video-script.zip</a> <a class="btn ghost" href="skills/muse-video.zip" download>muse-video.zip</a> <a class="btn ghost" href="skills/video-edit.zip" download>video-edit.zip</a> <a class="btn ghost" href="skills/kopi-compliance-review.zip" download>kopi-compliance-review.zip</a> <a class="btn ghost" href="skills/platform-publish.zip" download>platform-publish.zip</a></p></section><h2>Labs</h2><ol><li><a href="#lab01">Lab 01 — Set Up Your Muse Video Studio</a></li><li><a href="#lab02">Lab 02 — Plan the Story with Muse and the Storytelling Skill</a></li><li><a href="#lab03">Lab 03 — Storyboard Artifact, Editing Standards and Work Plan</a></li><li><a href="#lab04">Lab 04 — Create Episode 1 in Muse</a></li><li><a href="#lab05">Lab 05 — Edit, Review and Refine: in Muse or LahLah Video</a></li><li><a href="#lab06">Lab 06 — Build a Compliance Skill and Plan Remedial Actions</a></li><li><a href="#lab07">Lab 07 — Mini Capstone: Your Own Short Film, Idea to Upload</a></li></ol><h2 id="lab01">Lab 01 — Set Up Your Muse Video Studio</h2><p class="sub">Muse (muse.ai or the app) — skills, a side chat and a project folder; LahLah Video on your laptop · <a href="lab-01-set-up-your-muse-video-studio/prompts.html">lab prompt page</a> · <a href="lab-01-set-up-your-muse-video-studio/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — check the studio tools (no generation)</span><button onclick="copyText('l1p0')" aria-label="Copy PROMPT A — check the studio tools (no generation)">Copy</button></div><pre id="l1p0">This side chat is for the WSQ course &quot;Agentic AI for Video
+Creation&quot;. Don&#x27;t generate any media and don&#x27;t message anyone.
+
+Report as a short table:
+1. Your image and video generation tools, with the maximum clip
+   length, how many per request, sizes and whether audio is
+   included.
+2. How you keep the same character face across shots.
+3. Where custom skills (folders with SKILL.md) live.
+4. Run ffmpeg -version, ffprobe -version and
+   python3 -c &quot;import PIL; print(PIL.__version__)&quot; and give me
+   the first line of each.
+5. How I download files from you, and how I upload them.
+Say which answers you verified and which you are unsure of.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — install the seven skills</span><button onclick="copyText('l1p1')" aria-label="Copy PROMPT B — install the seven skills">Copy</button></div><pre id="l1p1">I&#x27;ve attached kopi-coins-skills.zip. Unzip it so each skill
+folder sits in ~/workspace/custom-skills/&lt;name&gt;/ with its
+SKILL.md at the top. Then list the skills you installed: name,
+the job it does, the words in my request that would make you
+load it, and what it hands to the next skill.
+
+Finish with the order the seven video skills run in for one
+episode, from idea to publish.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — set up the project folder</span><button onclick="copyText('l1p2')" aria-label="Copy PROMPT C — set up the project folder">Copy</button></div><pre id="l1p2">I&#x27;ve attached studio-brief.pdf. Set up the Episode 1 project:
+
+1. Create kopi-coins-ep01/ with the subfolders sheets/,
+   frames/, clips/ and edit/.
+2. Save the brief as 00-studio-brief.md.
+3. Write PROJECT.md with these rules, and read it at the start
+   of every task in this side chat:
+   - General money education only; fictional people only.
+   - Ask before every batch of images or clips, and say how
+     many.
+   - Never post, email or buy anything for this project.
+   - Save every file here, named by stage or shot ID.
+4. Show me the folder tree.</pre></section><h2 id="lab02">Lab 02 — Plan the Story with Muse and the Storytelling Skill</h2><p class="sub">Muse — the Ep1 side chat and the storytelling skill · <a href="lab-02-plan-the-story-with-muse/prompts.html">lab prompt page</a> · <a href="lab-02-plan-the-story-with-muse/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — creative brief (storytelling skill)</span><button onclick="copyText('l2p0')" aria-label="Copy PROMPT A — creative brief (storytelling skill)">Copy</button></div><pre id="l2p0">Use the storytelling skill. Read the studio brief in this
+project and the attached episode idea.
+
+Write a one-page creative brief for Episode 1, &quot;The Rainy-Day
+Tin&quot;: audience, the one message, platform and format (TikTok,
+9:16, 60 seconds), tone, logline, characters, call to action,
+must include, must avoid.
+
+Rules: general money education only. No product names, no
+promised returns, no numbers we cannot source. Ask me up to
+three questions before you write if anything is unclear.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — the 60-second script</span><button onclick="copyText('l2p1')" aria-label="Copy PROMPT B — the 60-second script">Copy</button></div><pre id="l2p1">Using the approved brief, write the script for Episode 1.
+
+Six scenes, timed to exactly 60 seconds:
+hook (0-5s), set-up, turn, choice, payoff, end card (55-60s).
+
+For each scene give: time range, what we SEE, voice-over or
+dialogue, on-screen text, and sound (music cue or effect).
+Keep spoken lines short — under 140 words in total.
+End card: &quot;Start your rainy-day tin this payday.&quot; plus the
+disclaimer from the studio brief.
+
+Then check the script against the storytelling skill&#x27;s five
+story rules: a table, beat by beat, PASS or FAIL. Rewrite only
+the beats that fail. Start 00-show-notes: who knows what, and
+who holds the tin.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — script review for edits</span><button onclick="copyText('l2p2')" aria-label="Copy PROMPT C — script review for edits">Copy</button></div><pre id="l2p2">Review script-v1 as a video editor before production.
+
+Make a table, one row per scene: scene, what the scene must
+make the viewer feel, the edit types it needs (for example cut,
+cutaway or B-roll, match cut, montage, J or L cut, text
+overlay, speed ramp, transition, music cue), and why each edit
+serves the story.
+
+Then list two scenes where a different edit would be stronger,
+and say what you would change.</pre></section><section class="card"><div class="row"><span class="label">PROMPT D — quality-issue forecast</span><button onclick="copyText('l2p3')" aria-label="Copy PROMPT D — quality-issue forecast">Copy</button></div><pre id="l2p3">For the same six scenes, forecast the quality issues we are
+most likely to meet when Muse generates this episode.
+
+Group them as: technical (picture and sound), AI generation
+(for example face drift, extra fingers, garbled text), story
+and continuity, and compliance (music rights, disclaimer,
+misleading money claims).
+
+For each issue give the scene, how we would notice it, and
+one way to prevent it in the prompt or the edit.</pre></section><h2 id="lab03">Lab 03 — Storyboard Artifact, Editing Standards and Work Plan</h2><p class="sub">Muse — the muse-reference-sheets and storyboard skills, an HTML storyboard page · <a href="lab-03-storyboard-standards-and-work-plan/prompts.html">lab prompt page</a> · <a href="lab-03-storyboard-standards-and-work-plan/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — plan the reference sheets (muse-reference-sheets skill)</span><button onclick="copyText('l3p0')" aria-label="Copy PROMPT A — plan the reference sheets (muse-reference-sheets skill)">Copy</button></div><pre id="l3p0">Use the muse-reference-sheets skill in plan mode: no generation.
+
+Film look for every prompt: warm slice-of-life look, soft
+natural window light, kopi brown, cream and teal accents,
+gentle film grain, Singapore HDB interiors.
+
+Plan sheets for Rachel Tan (29), Ah Ma (74), the HDB living
+room, Rachel&#x27;s desk at night and the blue butter-cookie tin.
+Characters: five traits that never change, one signature
+detail nobody else has, and a voice line.
+Rachel: shoulder-length black hair, round tortoiseshell
+glasses, mustard-yellow cardigan over a white T-shirt.
+Ah Ma: short silver permed hair, jade bangle on the left
+wrist, floral blouse.
+Write each sheet prompt with the skill&#x27;s rules (grey, three
+panels, one face; empty three-quarter rooms; the tin&#x27;s six
+states). Save it as 02-storyboard__asset-bible.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — storyboard artifact (storyboard skill)</span><button onclick="copyText('l3p1')" aria-label="Copy PROMPT B — storyboard artifact (storyboard skill)">Copy</button></div><pre id="l3p1">Use the storyboard skill on the approved Episode 1 script.
+
+Make the storyboard as an HTML page: six to eight shot cards
+for TikTok, 9:16, 60 seconds. Each card: shot ID (S01-SH01),
+time, shot size, camera angle, camera move (in plain words:
+slow push-in, static, arc left), the one action, characters, dialogue or
+VO, on-screen text, sound, continuity line and asset references.
+
+Faces in the upper third; text clear of the bottom 20% of the
+frame (35% if you also post to Reels). Respect the 180-degree rule in the video-call scene.
+Mark it DRAFT and stop for my review.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — request changes, then approve</span><button onclick="copyText('l3p2')" aria-label="Copy PROMPT C — request changes, then approve">Copy</button></div><pre id="l3p2">Changes to the storyboard:
+- S01-SH01: start on the $1,400 repair quote, ECU, camera
+  [CAMERA_MOVE, e.g. Dolly In].
+- S03-SH01: high angle on the tin, camera Static.
+- Payoff shot: mirror the framing of the hook.
+Keep every other shot unchanged. Show me the new version.
+
+(When every shot is right, reply only: APPROVED)</pre></section><section class="card"><div class="row"><span class="label">PROMPT D — editing standards and guidelines</span><button onclick="copyText('l3p3')" aria-label="Copy PROMPT D — editing standards and guidelines">Copy</button></div><pre id="l3p3">Write the editing standards: the rules every Kopi &amp; Coins
+episode must meet before it is published.
+
+Sections:
+1. Brand: colours, fonts, logo position, end card.
+2. Story: hook in the first 3 seconds, one message, pacing.
+3. Captions: always on, accuracy, line length, safe area.
+4. Audio: dialogue clarity, music under voice, loudness target.
+5. Legal: music and image rights, no personal data, money
+   messaging (general education only, no promised returns,
+   disclaimer), labelling AI-generated content.
+6. Platform: 9:16, 1080x1920, frame rate, duration limits,
+   TikTok and YouTube AI-content labels.
+
+Make every rule checkable, with a number or a yes/no test.</pre></section><section class="card"><div class="row"><span class="label">PROMPT E — post-production work plan</span><button onclick="copyText('l3p4')" aria-label="Copy PROMPT E — post-production work plan">Copy</button></div><pre id="l3p4">Create a post-production work plan for Episode 1 as CSV with
+columns: stage, task, owner, start day, duration (hours),
+depends on, review gate, done when.
+
+Stages in order: reference sheets in Muse, key frames, clips
+from approved key frames, remakes, assembly in Muse or LahLah
+Video, story review, fine cut, sound mix, captions, technical
+QC, compliance review, approval, export, publish.
+
+We have 10 working days. Put a human approval gate before
+publish, and allow one day for regenerating failed shots.</pre></section><h2 id="lab04">Lab 04 — Create Episode 1 in Muse</h2><p class="sub">Muse — Muse Image and Muse Video, with the video-script, muse-reference-sheets, storyboard and muse-video skills · <a href="lab-04-create-episode-1-in-muse/prompts.html">lab prompt page</a> · <a href="lab-04-create-episode-1-in-muse/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — shots, assets and clip prompts (video-script skill)</span><button onclick="copyText('l4p0')" aria-label="Copy PROMPT A — shots, assets and clip prompts (video-script skill)">Copy</button></div><pre id="l4p0">Use the video-script skill on the approved storyboard.
+
+For every shot give: shot ID, timeline seconds (a Muse clip is
+about 10 s; trim the rest in the edit), the one action,
+dialogue or VO, on-screen text (added in the edit, never
+generated), the assets in shot with their five fixed traits,
+and the clip prompt.
+
+Scene prompt formula:
+<mark>[SHOT_SIZE]</mark> <mark>[ANGLE]</mark> of <mark>[SUBJECT]</mark>, <mark>[ACTION]</mark>, in
+<mark>[LOCATION_TIME]</mark>, <mark>[LIGHTING]</mark>, <mark>[MOOD]</mark>, <mark>[COLOUR_GRADE]</mark>,
+camera: <mark>[CAMERA_MOVE]</mark>, <mark>[LENS]</mark>, vertical 9:16, no on-screen
+text, no logos.
+Apply the skill&#x27;s scene prompt rules: everyone named &quot;and
+nobody else&quot;, one continuous shot, exact lines spoken as
+written, each voice line, lines end 2-3 s before the clip.
+
+Show it as an HTML page marked DRAFT and stop.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — usage plan, then the reference sheets</span><button onclick="copyText('l4p1')" aria-label="Copy PROMPT B — usage plan, then the reference sheets">Copy</button></div><pre id="l4p1">Use the muse-video skill to plan Episode 1.
+
+1. Check the storyboard and script are APPROVED.
+2. Make a usage table: sheets, key frames, clips, +30% for
+   retries. Today&#x27;s limit: <mark>[CLIP_LIMIT]</mark> clips. Ask before every
+   batch and say how many.
+3. On my Go, use the muse-reference-sheets skill: make the
+   sheets in 02-storyboard__asset-bible, one at a time. Report
+   each sheet&#x27;s size and any fault you see, save the ones I
+   approve in sheets/, and record each snapshot_id in
+   status.md.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — key frames, chained to the sheets</span><button onclick="copyText('l4p2')" aria-label="Copy PROMPT C — key frames, chained to the sheets">Copy</button></div><pre id="l4p2">Use the storyboard skill to draw one key frame per shot,
+vertical 9:16, attaching the approved sheets of everyone in
+shot and resuming from the previous frame&#x27;s snapshot_id when
+the room is the same. Show them in shot order with the camera
+move and line beside each, and compare every face with its
+sheet. Remake only the frames I reject. Save the approved ones
+as frames/S01-SH01.png and so on.</pre></section><section class="card"><div class="row"><span class="label">PROMPT D — lock the opening, then the rest</span><button onclick="copyText('l4p3')" aria-label="Copy PROMPT D — lock the opening, then the rest">Copy</button></div><pre id="l4p3">Use the muse-video skill. Make the opening clips only
+(<mark>[OPENING_SHOT_IDS]</mark>), each resumed from its key frame&#x27;s
+snapshot_id, then stop. Measure each with ffprobe and look at
+frames at 0, 2.5, 5 and 7.5 s. I will listen to the voices.
+
+On my OK, make every other clip from its key frame, at most
+six per message, and keep status.md up to date: shot, key
+frame, clip, snapshot_id, size / fps / seconds, status.</pre></section><section class="card"><div class="row"><span class="label">PROMPT E — fix only what is broken, then hand off</span><button onclick="copyText('l4p4')" aria-label="Copy PROMPT E — fix only what is broken, then hand off">Copy</button></div><pre id="l4p4">S03-SH01: the tin has no dent and the label text is garbled.
+Change only that in its prompt — no text in the prompt; we add
+the labels in the edit — and remake this clip only, from its
+key frame snapshot. Keep both versions; I will pick one.
+
+When every shot is approved, copy the approved takes into edit/
+as S01-SH01.mp4 and so on, and write lahlah-edit.json (schema
+lahlah-edit/1, platform tiktok, 9:16, fps from ffprobe,
+clips in timeline order with trim_in and trim_out,
+transitions from the storyboard, captions in timeline seconds;
+higgsfield_project names this Muse project) and captions.srt.
+Zip edit/ as kopi-coins-ep01-edit.zip and save it to my
+Library. Finish with the status table and the number of images
+and clips made.</pre></section><h2 id="lab05">Lab 05 — Edit, Review and Refine: in Muse or LahLah Video</h2><p class="sub">Muse — the video-edit skill on Muse&#x27;s own computer, or LahLah Video on your laptop · <a href="lab-05-edit-review-and-refine/prompts.html">lab prompt page</a> · <a href="lab-05-edit-review-and-refine/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — cut v1 (video-edit skill)</span><button onclick="copyText('l5p0')" aria-label="Copy PROMPT A — cut v1 (video-edit skill)">Copy</button></div><pre id="l5p0">Use the video-edit skill on edit/lahlah-edit.json (or on the
+mock-clips I attached, if I have no clips of my own).
+Route: [entirely in Muse | ZIP for LahLah Video].
+
+- Name cards the first time we meet Rachel (&quot;Rachel Tan, 29&quot;)
+  and Ah Ma (&quot;Ah Ma, 74&quot;).
+- Captions on every spoken line, two lines at most, above the
+  bottom 35% of the frame.
+- Music under the voices; end card held 4 s with the call to
+  action and the disclaimer.
+- Export EP01_v1.mp4 at 1080x1920, about -14 LUFS, send it here,
+  and give me the QC table measured from the file.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — story review</span><button onclick="copyText('l5p1')" aria-label="Copy PROMPT B — story review">Copy</button></div><pre id="l5p1">I watched EP01_v1 on my phone. Here are my notes per scene:
+<mark>[YOUR NOTES]</mark>
+
+Make a story review table, one row per scene: intended
+feeling, the feeling it actually creates, and one specific
+change that would strengthen the story and emotion (pacing,
+shot order, reaction shot, music, text). Then rank the three
+changes that matter most.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — technical QC report</span><button onclick="copyText('l5p2')" aria-label="Copy PROMPT C — technical QC report">Copy</button></div><pre id="l5p2">Measure EP01_v1.mp4 on your computer: resolution, frame rate,
+duration (ffprobe), integrated loudness and true peak (ffmpeg
+ebur128), and look at one frame per shot plus the last 3 s.
+I add: caption errors <mark>[N]</mark>, continuity notes <mark>[NOTES]</mark>.
+
+Check each against the editing standards in this project.
+Return a table: parameter, value, target, PASS or FAIL,
+evidence, fix. Use the cheapest fix that works.</pre></section><section class="card"><div class="row"><span class="label">PROMPT D — remake one clip (muse-video skill)</span><button onclick="copyText('l5p3')" aria-label="Copy PROMPT D — remake one clip (muse-video skill)">Copy</button></div><pre id="l5p3">Use the muse-video skill. Remake <mark>[SHOT_ID]</mark> only, resumed from
+its approved key frame snapshot, with this change: <mark>[CHANGE]</mark>.
+Camera <mark>[CAMERA_MOVE]</mark>. Keep everything else in the prompt word
+for word. Make one clip, measure it, save it as <mark>[SHOT_ID]</mark>_v2.mp4,
+update status.md and point its src in lahlah-edit.json at the
+new file.</pre></section><section class="card"><div class="row"><span class="label">COMMANDS — read the file yourself (optional, FFmpeg)</span><button onclick="copyText('l5p4')" aria-label="Copy COMMANDS — read the file yourself (optional, FFmpeg)">Copy</button></div><pre id="l5p4"># resolution, frame rate and duration
+ffprobe -v error -select_streams v:0 \
+  -show_entries stream=width,height,r_frame_rate:format=duration \
+  -of default=nw=1 EP01_v1.mp4
+
+# integrated loudness (LUFS) and true peak (dBTP)
+ffmpeg -i EP01_v1.mp4 -af loudnorm=print_format=summary -f null -</pre></section><h2 id="lab06">Lab 06 — Build a Compliance Skill and Plan Remedial Actions</h2><p class="sub">Muse — your own skill: kopi-compliance-review · <a href="lab-06-compliance-skill-and-remedial-actions/prompts.html">lab prompt page</a> · <a href="lab-06-compliance-skill-and-remedial-actions/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — run the compliance review</span><button onclick="copyText('l6p0')" aria-label="Copy PROMPT A — run the compliance review">Copy</button></div><pre id="l6p0">Use the kopi-compliance-review skill on Episode 1 v2.
+
+Evidence: my QC report, captions.srt, the approved script, the
+music licence note and episode-01-v2-notes.pdf (attached).
+
+One row per finding: standard, evidence (timecode, frame or
+reading), risk (high, medium, low) with a reason, and the
+remedial action. Mark anything you cannot verify as
+UNVERIFIED. Do not approve the episode.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — remedial action plan</span><button onclick="copyText('l6p1')" aria-label="Copy PROMPT B — remedial action plan">Copy</button></div><pre id="l6p1">Turn the findings into a remedial action plan as CSV:
+finding, standard, risk, corrective action, owner, due, how
+we verify the fix, how we prevent it recurring.
+
+Order by risk, high first. Where the fix is a re-make, name the
+shot ID and the muse-video prompt change, remade from its
+approved key frame.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — improve the skill</span><button onclick="copyText('l6p2')" aria-label="Copy PROMPT C — improve the skill">Copy</button></div><pre id="l6p2">The finding &quot;<mark>[FINDING]</mark>&quot; came from a gap in our process. Draft
+one new rule for the kopi-compliance-review skill that would
+catch it next time: the rule, how to check it, the evidence
+to record. Show the updated SKILL.md section so I can paste
+it in, then ask Muse to replace the installed copy.</pre></section><h2 id="lab07">Lab 07 — Mini Capstone: Your Own Short Film, Idea to Upload</h2><p class="sub">Muse — all skills, Muse Image and Video, the cut on Muse&#x27;s computer or in LahLah Video, platform-publish · <a href="lab-07-mini-capstone-your-own-short-film/prompts.html">lab prompt page</a> · <a href="lab-07-mini-capstone-your-own-short-film/README.pdf">lab guide</a></p><section class="card"><div class="row"><span class="label">PROMPT A — your idea to an approved storyboard</span><button onclick="copyText('l7p0')" aria-label="Copy PROMPT A — your idea to an approved storyboard">Copy</button></div><pre id="l7p0">Use the storytelling skill, then the storyboard skill.
+
+My short film: <mark>[ONE-LINE IDEA]</mark>. Genre <mark>[GENRE]</mark>, for
+<mark>[PLATFORM]</mark>, vertical 9:16, <mark>[LENGTH: 20-40]</mark> seconds, <mark>[2-4]</mark>
+shots of about 10 s, fictional characters only: <mark>[WHO]</mark>.
+
+Give me three loglines and stop. After I pick one, write the
+brief, the asset bible (characters, location, props) and the
+storyboard page marked DRAFT, then stop for my approval.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — cast, then shoot within a limit</span><button onclick="copyText('l7p1')" aria-label="Copy PROMPT B — cast, then shoot within a limit">Copy</button></div><pre id="l7p1">Use the video-script skill on the approved storyboard, then
+the muse-video skill.
+
+1. The muse-reference-sheets skill: one sheet per character
+   (one face), the location (empty) and the key prop; I approve
+   each. Then one key frame per shot, chained by snapshot_id.
+2. Make the opening clip first and stop so I can listen; put
+   each spoken line in quotes with the speaker named.
+3. On my OK, make the other clips from their key frames.
+
+Hard limit: <mark>[CLIP_LIMIT]</mark> clips in total; ask before each batch.
+Folder: capstone-[film-title]/. Finish with status.md,
+lahlah-edit.json (fps from ffprobe) and captions.srt. Then use
+the video-edit skill to cut EP02_v1.mp4 and send it here.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — publish privately (platform-publish skill)</span><button onclick="copyText('l7p2')" aria-label="Copy PROMPT C — publish privately (platform-publish skill)">Copy</button></div><pre id="l7p2">Use the platform-publish skill for EP02_v1 (&quot;<mark>[FILM TITLE]</mark>&quot;)
+on <mark>[PLATFORM]</mark>.
+
+Give me: export settings, a title under 60 characters, a
+description with the AI disclosure, five hashtags, a cover
+prompt, and the exact clicks to switch on the AI-content
+label. The upload stays Private (YouTube) or a draft (TikTok).
+Do not publish or post anything yourself.</pre></section><section class="card"><div class="row"><span class="label">PROMPT D — adoption plan</span><button onclick="copyText('l7p3')" aria-label="Copy PROMPT D — adoption plan">Copy</button></div><pre id="l7p3">Write an adoption plan for running Kopi &amp; Coins on Muse and
+LahLah Video.
+
+Use my numbers: Episode 1 took <mark>[HOURS]</mark> hours, <mark>[IMAGES]</mark> images
+and <mark>[CLIPS]</mark> clips; my capstone film took <mark>[HOURS]</mark> hours,
+<mark>[IMAGES]</mark> images and <mark>[CLIPS]</mark> clips; fixing things in stills
+first saved about <mark>[SAVED]</mark> clips.
+
+Sections: baseline; a 4-week pilot (scope, team); at least four
+metrics with targets; training and support; governance (clip
+limits, stills-before-clips rule, approval gates, the
+compliance skill, AI labels, what Muse may connect to and who
+may publish); the decision point to scale, adjust or stop.</pre></section></main><div id="toast" class="toast" role="status" aria-live="polite">Copied — paste it into Muse</div><script>
+function copyText(id){const t=document.getElementById(id).innerText;
+const done=()=>{const s=document.getElementById('toast');s.classList.add('show');
+setTimeout(()=>s.classList.remove('show'),1400)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
+else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);
+a.select();document.execCommand('copy');a.remove();done()}}
+</script></body></html>

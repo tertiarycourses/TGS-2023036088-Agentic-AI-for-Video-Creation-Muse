@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Lab 07 prompts — Mini Capstone: Your Own Short Film, Idea to Upload</title><style>
+:root{--ink:#21201C;--muted:#6B6862;--accent:#D97757;--teal:#2F7F7A;
+--cream:#FAF9F5;--card:#fff;--rule:#E5E1D8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,
+"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);
+line-height:1.5}main{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 10px}
+.sub{color:var(--muted);margin:0 0 18px}.card{background:var(--card);
+border:1px solid var(--rule);border-radius:12px;padding:16px 18px;
+margin:14px 0}.row{display:flex;gap:10px;align-items:center;
+justify-content:space-between;flex-wrap:wrap}.label{font-weight:700}
+pre{white-space:pre-wrap;background:#F4F1EA;border-radius:8px;padding:12px;
+font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;margin:10px 0 0}
+mark{background:#FDE7C8;border-radius:3px;padding:0 2px}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:8px;
+padding:9px 14px;cursor:pointer;background:var(--accent);color:#fff;
+text-decoration:none;display:inline-block}.btn.alt{background:var(--teal)}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+button:focus-visible,.btn:focus-visible{outline:3px solid #1f6feb;
+outline-offset:2px}.toast{position:fixed;bottom:18px;left:50%;
+transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px
+16px;border-radius:8px;opacity:0;transition:opacity .2s}.toast.show{
+opacity:1}ol li,ul li{margin:4px 0}table{border-collapse:collapse;
+width:100%}td,th{border-bottom:1px solid var(--rule);padding:8px;
+text-align:left;vertical-align:top}.tag{font-size:13px;color:var(--teal);
+font-weight:600}
+</style></head><body><main><p><a class="btn ghost" href="../index.html">← Labs home</a> <a class="btn alt" href="../prompt-builder.html">Prompt Builder</a> <a class="btn" href="https://muse.ai/" target="_blank" rel="noopener">Open Muse</a></p><h1>Lab 07 — Mini Capstone: Your Own Short Film, Idea to Upload</h1><p class="sub">Muse — all skills, Muse Image and Video, the cut on Muse&#x27;s computer or in LahLah Video, platform-publish · about 55 minutes · K5, A7</p><p>Prove you can run the whole pipeline on a story of your own: approve the board, generate within a limit, cut, check, publish privately with the AI label on, and plan the adoption with your own numbers.</p><h2>Steps</h2><ol><li><b>Pitch your film</b> — Any story you like, 20-40 seconds, 2-4 shots of about 10 s, fictional people only. Fill short-film-brief-template.pdf.</li><li><b>New side chat and folder</b> — Open a side chat &quot;Capstone – [FILM TITLE]&quot;; set up the folder from project-capstone-setup.pdf.</li><li><b>Idea to approved board</b> — Prompt A chains storytelling and storyboard: three loglines, then the brief, asset bible and board. Approve it.</li><li><b>Cast, then shoot</b> — Prompt B: sheets, key frames chained by snapshot_id, the opening clip first, then the rest within your clip limit.</li><li><b>Cut and export</b> — The video-edit skill, in Muse or LahLah Video: captions, music under the voices, end card, AI label; export EP02_v1.mp4.</li><li><b>Check, publish privately, plan</b> — Run kopi-compliance-review, then Prompt C (platform-publish, Private or draft) and Prompt D (adoption plan).</li></ol><h2>Prompts</h2><p class="sub">Change only the <mark>[HIGHLIGHTED]</mark> words, then Copy and paste into the episode's Muse side chat.</p><section class="card"><div class="row"><span class="label">PROMPT A — your idea to an approved storyboard</span><button onclick="copyText('p0')" aria-label="Copy PROMPT A — your idea to an approved storyboard">Copy</button></div><pre id="p0">Use the storytelling skill, then the storyboard skill.
+
+My short film: <mark>[ONE-LINE IDEA]</mark>. Genre <mark>[GENRE]</mark>, for
+<mark>[PLATFORM]</mark>, vertical 9:16, <mark>[LENGTH: 20-40]</mark> seconds, <mark>[2-4]</mark>
+shots of about 10 s, fictional characters only: <mark>[WHO]</mark>.
+
+Give me three loglines and stop. After I pick one, write the
+brief, the asset bible (characters, location, props) and the
+storyboard page marked DRAFT, then stop for my approval.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — cast, then shoot within a limit</span><button onclick="copyText('p1')" aria-label="Copy PROMPT B — cast, then shoot within a limit">Copy</button></div><pre id="p1">Use the video-script skill on the approved storyboard, then
+the muse-video skill.
+
+1. The muse-reference-sheets skill: one sheet per character
+   (one face), the location (empty) and the key prop; I approve
+   each. Then one key frame per shot, chained by snapshot_id.
+2. Make the opening clip first and stop so I can listen; put
+   each spoken line in quotes with the speaker named.
+3. On my OK, make the other clips from their key frames.
+
+Hard limit: <mark>[CLIP_LIMIT]</mark> clips in total; ask before each batch.
+Folder: capstone-[film-title]/. Finish with status.md,
+lahlah-edit.json (fps from ffprobe) and captions.srt. Then use
+the video-edit skill to cut EP02_v1.mp4 and send it here.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — publish privately (platform-publish skill)</span><button onclick="copyText('p2')" aria-label="Copy PROMPT C — publish privately (platform-publish skill)">Copy</button></div><pre id="p2">Use the platform-publish skill for EP02_v1 (&quot;<mark>[FILM TITLE]</mark>&quot;)
+on <mark>[PLATFORM]</mark>.
+
+Give me: export settings, a title under 60 characters, a
+description with the AI disclosure, five hashtags, a cover
+prompt, and the exact clicks to switch on the AI-content
+label. The upload stays Private (YouTube) or a draft (TikTok).
+Do not publish or post anything yourself.</pre></section><section class="card"><div class="row"><span class="label">PROMPT D — adoption plan</span><button onclick="copyText('p3')" aria-label="Copy PROMPT D — adoption plan">Copy</button></div><pre id="p3">Write an adoption plan for running Kopi &amp; Coins on Muse and
+LahLah Video.
+
+Use my numbers: Episode 1 took <mark>[HOURS]</mark> hours, <mark>[IMAGES]</mark> images
+and <mark>[CLIPS]</mark> clips; my capstone film took <mark>[HOURS]</mark> hours,
+<mark>[IMAGES]</mark> images and <mark>[CLIPS]</mark> clips; fixing things in stills
+first saved about <mark>[SAVED]</mark> clips.
+
+Sections: baseline; a 4-week pilot (scope, team); at least four
+metrics with targets; training and support; governance (clip
+limits, stills-before-clips rule, approval gates, the
+compliance skill, AI labels, what Muse may connect to and who
+may publish); the decision point to scale, adjust or stop.</pre></section><h2>Check your work</h2><ul><li>Your capstone side chat and folder hold the brief, the approved storyboard and the approved script.</li><li>Sheets approved and every clip resumed from an approved key frame, within your clip limit.</li><li>EP02_v1.mp4 exported: your film, 9:16, captions on, AI label on the end card.</li><li>The compliance review shows no high-risk findings.</li><li>A screenshot shows the private or draft upload with the AI label switched on.</li><li>The adoption plan has a baseline, a pilot, four metrics with targets, governance and a decision point.</li></ul></main><div id="toast" class="toast" role="status" aria-live="polite">Copied — paste it into Muse</div><script>
+function copyText(id){const t=document.getElementById(id).innerText;
+const done=()=>{const s=document.getElementById('toast');s.classList.add('show');
+setTimeout(()=>s.classList.remove('show'),1400)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
+else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);
+a.select();document.execCommand('copy');a.remove();done()}}
+</script></body></html>

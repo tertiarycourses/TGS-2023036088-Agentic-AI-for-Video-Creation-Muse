@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Lab 01 prompts — Set Up Your Muse Video Studio</title><style>
+:root{--ink:#21201C;--muted:#6B6862;--accent:#D97757;--teal:#2F7F7A;
+--cream:#FAF9F5;--card:#fff;--rule:#E5E1D8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,
+"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);
+line-height:1.5}main{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 10px}
+.sub{color:var(--muted);margin:0 0 18px}.card{background:var(--card);
+border:1px solid var(--rule);border-radius:12px;padding:16px 18px;
+margin:14px 0}.row{display:flex;gap:10px;align-items:center;
+justify-content:space-between;flex-wrap:wrap}.label{font-weight:700}
+pre{white-space:pre-wrap;background:#F4F1EA;border-radius:8px;padding:12px;
+font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;margin:10px 0 0}
+mark{background:#FDE7C8;border-radius:3px;padding:0 2px}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:8px;
+padding:9px 14px;cursor:pointer;background:var(--accent);color:#fff;
+text-decoration:none;display:inline-block}.btn.alt{background:var(--teal)}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+button:focus-visible,.btn:focus-visible{outline:3px solid #1f6feb;
+outline-offset:2px}.toast{position:fixed;bottom:18px;left:50%;
+transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px
+16px;border-radius:8px;opacity:0;transition:opacity .2s}.toast.show{
+opacity:1}ol li,ul li{margin:4px 0}table{border-collapse:collapse;
+width:100%}td,th{border-bottom:1px solid var(--rule);padding:8px;
+text-align:left;vertical-align:top}.tag{font-size:13px;color:var(--teal);
+font-weight:600}
+</style></head><body><main><p><a class="btn ghost" href="../index.html">← Labs home</a> <a class="btn alt" href="../prompt-builder.html">Prompt Builder</a> <a class="btn" href="https://muse.ai/" target="_blank" rel="noopener">Open Muse</a></p><h1>Lab 01 — Set Up Your Muse Video Studio</h1><p class="sub">Muse (muse.ai or the app) — skills, a side chat and a project folder; LahLah Video on your laptop · about 30 minutes · K5 (preview)</p><p>Install the studio once so every later lab is one prompt away: Muse loads the right skill and the right tool by name.</p><h2>Steps</h2><ol><li><b>Sign in to Muse</b> — muse.ai or the Muse app, with a Facebook, Instagram or Meta account. Free to start; Power or Maximum buys more weekly usage.</li><li><b>Open a side chat</b> — Chats › New side chat. Name the first message &quot;Kopi &amp; Coins – Ep1 micro-drama (TikTok)&quot;. Every Ep1 prompt goes here, never in your main chat.</li><li><b>Check the tools</b> — Prompt A: Muse lists its image and video tools with their limits and runs ffmpeg -version. No generation.</li><li><b>Install seven skills</b> — Attach kopi-coins-skills.zip and send Prompt B: Muse unzips it into ~/workspace/custom-skills/ and lists the skills in pipeline order.</li><li><b>Make the project folder</b> — Attach studio-brief.pdf and send Prompt C: the folder kopi-coins-ep01/, its subfolders and PROJECT.md with the studio&#x27;s rules.</li><li><b>Keep approvals on</b> — Settings: leave Muse asking before it sends, posts or buys anything. Never tick &quot;always allow&quot; in class.</li><li><b>Install LahLah Video</b> — On your laptop, paste the one-line installer into Terminal (Mac) or PowerShell (Windows). The app opens when it finishes.</li></ol><h2>Prompts</h2><p class="sub">Change only the <mark>[HIGHLIGHTED]</mark> words, then Copy and paste into the episode's Muse side chat.</p><section class="card"><div class="row"><span class="label">PROMPT A — check the studio tools (no generation)</span><button onclick="copyText('p0')" aria-label="Copy PROMPT A — check the studio tools (no generation)">Copy</button></div><pre id="p0">This side chat is for the WSQ course &quot;Agentic AI for Video
+Creation&quot;. Don&#x27;t generate any media and don&#x27;t message anyone.
+
+Report as a short table:
+1. Your image and video generation tools, with the maximum clip
+   length, how many per request, sizes and whether audio is
+   included.
+2. How you keep the same character face across shots.
+3. Where custom skills (folders with SKILL.md) live.
+4. Run ffmpeg -version, ffprobe -version and
+   python3 -c &quot;import PIL; print(PIL.__version__)&quot; and give me
+   the first line of each.
+5. How I download files from you, and how I upload them.
+Say which answers you verified and which you are unsure of.</pre></section><section class="card"><div class="row"><span class="label">PROMPT B — install the seven skills</span><button onclick="copyText('p1')" aria-label="Copy PROMPT B — install the seven skills">Copy</button></div><pre id="p1">I&#x27;ve attached kopi-coins-skills.zip. Unzip it so each skill
+folder sits in ~/workspace/custom-skills/&lt;name&gt;/ with its
+SKILL.md at the top. Then list the skills you installed: name,
+the job it does, the words in my request that would make you
+load it, and what it hands to the next skill.
+
+Finish with the order the seven video skills run in for one
+episode, from idea to publish.</pre></section><section class="card"><div class="row"><span class="label">PROMPT C — set up the project folder</span><button onclick="copyText('p2')" aria-label="Copy PROMPT C — set up the project folder">Copy</button></div><pre id="p2">I&#x27;ve attached studio-brief.pdf. Set up the Episode 1 project:
+
+1. Create kopi-coins-ep01/ with the subfolders sheets/,
+   frames/, clips/ and edit/.
+2. Save the brief as 00-studio-brief.md.
+3. Write PROJECT.md with these rules, and read it at the start
+   of every task in this side chat:
+   - General money education only; fictional people only.
+   - Ask before every batch of images or clips, and say how
+     many.
+   - Never post, email or buy anything for this project.
+   - Save every file here, named by stage or shot ID.
+4. Show me the folder tree.</pre></section><h2>Check your work</h2><ul><li>A side chat named for Episode 1 exists, apart from the main chat.</li><li>Prompt A returned Muse&#x27;s image and video tools with limits, and the ffmpeg, ffprobe and Pillow versions it ran.</li><li>Seven skills sit in ~/workspace/custom-skills/, and Muse listed them in pipeline order.</li><li>kopi-coins-ep01/ exists with sheets/, frames/, clips/, edit/, 00-studio-brief.md and PROJECT.md.</li><li>Approvals are on: Muse asks before sending, posting or buying.</li><li>LahLah Video opens on your laptop.</li></ul></main><div id="toast" class="toast" role="status" aria-live="polite">Copied — paste it into Muse</div><script>
+function copyText(id){const t=document.getElementById(id).innerText;
+const done=()=>{const s=document.getElementById('toast');s.classList.add('show');
+setTimeout(()=>s.classList.remove('show'),1400)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
+else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);
+a.select();document.execCommand('copy');a.remove();done()}}
+</script></body></html>
