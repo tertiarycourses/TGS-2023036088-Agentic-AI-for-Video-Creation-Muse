@@ -1,5 +1,10 @@
 # Courseware Changelog
 
+## v7.1 - 29 November 2026 — Meta Muse edition
+
+- Assessment: the Practical Performance paper now names the Muse tools and the evidence the Muse labs produce (PP v12, Muse edition); same tasks and A1-A7. The written assessment is unchanged.
+- Version bump for the deck, LP, LG and labs (180 slides; real PowerPoint CLEAN).
+
 ## v7.0 - 28 November 2026 — Meta Muse edition
 
 - A third edition, alongside Flova + Hermes (v5.x) and Claude + Higgsfield (v6.x), copied from v6.3 and changed through `build/vc_muse.py`. Same Learning Units, Learning Outcomes, TSC K1-K5 / A1-A7 and assessment papers (unchanged, checksums verified).

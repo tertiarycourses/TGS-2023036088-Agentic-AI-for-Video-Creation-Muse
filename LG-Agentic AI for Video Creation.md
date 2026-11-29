@@ -1,6 +1,6 @@
 # Agentic AI for Video Creation — Learner Guide
 
-TGS-2023036088 · Version 7.0 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
+TGS-2023036088 · Version 7.1 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
 
 ## How to Use This Guide
 

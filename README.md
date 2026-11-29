@@ -9,7 +9,7 @@ Turn an idea into a published short video in two days. You set up Meta's Muse, a
 | TSC | Video Editing-4 (`MED-MPN-4005-1.1`), Skills Framework for Media |
 | Duration | 2 days, 16 hours (14 training hours + 2 assessment hours) |
 | Class time | 9:30 AM – 6:30 PM |
-| Version | v7.0, Meta Muse edition, 28 November 2026 |
+| Version | v7.1, Meta Muse edition, 29 November 2026 |
 | Other editions | v6.3, Claude + Higgsfield — [TGS-2023036088-Agentic-AI-for-Video-Creation-Higgsfield](https://github.com/tertiarycourses/TGS-2023036088-Agentic-AI-for-Video-Creation-Higgsfield); v5.2, Flova + Hermes — [TGS-2023036088-Agentic-AI-for-Video-Creation-Flova](https://github.com/tertiarycourses/TGS-2023036088-Agentic-AI-for-Video-Creation-Flova) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-agentic-ai-for-video-creation.html) |
 | Funding | Up to 70% SkillsFuture funding for eligible Singapore Citizens and PRs (50% baseline; 70% for SMEs and learners aged 40 and above). Eligibility and terms apply. |
@@ -67,7 +67,7 @@ Each lab folder holds a README (PDF), a prompt page with one-click copy, the pro
 
 ## Courseware
 
-- [Slide deck (PPTX)](courseware/PPT-Agentic%20AI%20for%20Video%20Creation-v7.0.pptx) · [PDF](courseware/PPT-Agentic%20AI%20for%20Video%20Creation-v7.0.pdf) — the YouTube examples play in PowerPoint Slide Show after **Enable Content**; the Muse demo clip is embedded and plays offline.
+- [Slide deck (PPTX)](courseware/PPT-Agentic%20AI%20for%20Video%20Creation-v7.1.pptx) · [PDF](courseware/PPT-Agentic%20AI%20for%20Video%20Creation-v7.1.pdf) — the YouTube examples play in PowerPoint Slide Show after **Enable Content**; the Muse demo clip is embedded and plays offline.
 - [Learner Guide (DOCX)](courseware/LG-Agentic%20AI%20for%20Video%20Creation.docx) · [PDF](courseware/LG-Agentic%20AI%20for%20Video%20Creation.pdf)
 - [Lesson Plan (DOCX)](courseware/LP-Agentic%20AI%20for%20Video%20Creation.docx) · [PDF](courseware/LP-Agentic%20AI%20for%20Video%20Creation.pdf)
 
