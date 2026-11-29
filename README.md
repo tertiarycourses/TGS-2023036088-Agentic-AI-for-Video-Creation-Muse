@@ -9,7 +9,7 @@ Turn an idea into a published short video in two days. You set up Meta's Muse, a
 | TSC | Video Editing-4 (`MED-MPN-4005-1.1`), Skills Framework for Media |
 | Duration | 2 days, 16 hours (14 training hours + 2 assessment hours) |
 | Class time | 9:30 AM – 6:30 PM |
-| Version | v7.1, Meta Muse edition, 29 November 2026 |
+| Version | v7.2, Meta Muse edition, 29 November 2026 |
 | Other editions | v6.3, Claude + Higgsfield — [TGS-2023036088-Agentic-AI-for-Video-Creation-Higgsfield](https://github.com/tertiarycourses/TGS-2023036088-Agentic-AI-for-Video-Creation-Higgsfield); v5.2, Flova + Hermes — [TGS-2023036088-Agentic-AI-for-Video-Creation-Flova](https://github.com/tertiarycourses/TGS-2023036088-Agentic-AI-for-Video-Creation-Flova) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-agentic-ai-for-video-creation.html) |
 | Funding | Up to 70% SkillsFuture funding for eligible Singapore Citizens and PRs (50% baseline; 70% for SMEs and learners aged 40 and above). Eligibility and terms apply. |
@@ -40,7 +40,7 @@ Live labs pages: [labs home](https://tertiarycourses.github.io/TGS-2023036088-Ag
 | 04 · Create Episode 1 in Muse | 1 | Scene prompt rules, usage plan, sheets, key frames chained by `snapshot_id`, lock the opening, 10-second clips, hand-off ZIP | K2, A4 |
 | 05 · Edit, Review and Refine: in Muse or LahLah Video | 2 | Cut with the video-edit skill, story review, technical QC measured by Muse, three fixes, v2 (mock clips included) | K2, K3, A4, A5 |
 | 06 · Build a Compliance Skill and Plan Remedial Actions | 2 | Your own skill, findings, remedial action plan, v3 | K4, A6 |
-| 07 · Mini Capstone: Your Own Short Film, Idea to Upload | 2 | Your own short film through the whole skill chain, private upload with the AI label, adoption plan | K5, A7 |
+| 07 · Mini Capstone: Your Own Series in Muse, Sheets to Upload | 2 | Your own series: two character sheets, 3-5 one-clip episodes chained to them, the series cut (EP02_v1.mp4), private upload with the AI label, adoption plan | K5, A7 |
 
 Each lab folder holds a README (PDF), a prompt page with one-click copy, the prompts as PDF, mock assets (templates, samples, practice clips) and an evidence checklist.
 
@@ -62,12 +62,12 @@ Each lab folder holds a README (PDF), a prompt page with one-click copy, the pro
 ## Topics
 
 1. **Creative Strategy and End-to-End Video Production with Agentic AI** — AI history and its impact on video; use cases (AI movies, micro-dramas, singers, influencers, marketing videos) with YouTube examples; Muse basics (its own computer, Muse Image and Video, skills, approvals and the activity log); storytelling and storyboard principles; your Muse studio (skills, a side chat, a project folder); installing LahLah Video; a live demo: one sheet, key frame and clip made in Muse and cut on Muse's computer; quality issues, script review, standards, work plans.
-2. **AI-Assisted Video Editing, Storytelling and Quality Assurance** — the production run in Muse, references and the snapshot chain, camera moves, the scene prompt formula, pictures before clips, usage and plans, platforms, the case study *过来人 The OGs* (embedded), story and technical review, cutting in Muse, LahLah Video or CapCut.
+2. **AI-Assisted Video Editing, Storytelling and Quality Assurance** — the production run in Muse, references and the snapshot chain, the job transformation demo (*From Programmer to Manager of 10 AI Agents*: seven YouTube Shorts from two character sheets, and the prompt behind them), camera moves, the scene prompt formula, pictures before clips, usage and plans, platforms, the case study *过来人 The OGs* (embedded), story and technical review, cutting in Muse, LahLah Video or CapCut.
 3. **Workflow Optimisation, Industry Compliance and Emerging Video Technologies** — Muse skills, industry standards, remedial actions, publishing with AI labels, emerging technology and adoption, ethics.
 
 ## Courseware
 
-- [Slide deck (PPTX)](courseware/PPT-Agentic%20AI%20for%20Video%20Creation-v7.1.pptx) · [PDF](courseware/PPT-Agentic%20AI%20for%20Video%20Creation-v7.1.pdf) — the YouTube examples play in PowerPoint Slide Show after **Enable Content**; the Muse demo clip is embedded and plays offline.
+- [Slide deck (PPTX)](courseware/PPT-Agentic%20AI%20for%20Video%20Creation-v7.2.pptx) · [PDF](courseware/PPT-Agentic%20AI%20for%20Video%20Creation-v7.2.pdf) — the YouTube examples play in PowerPoint Slide Show after **Enable Content**; the Muse demo clip is embedded and plays offline.
 - [Learner Guide (DOCX)](courseware/LG-Agentic%20AI%20for%20Video%20Creation.docx) · [PDF](courseware/LG-Agentic%20AI%20for%20Video%20Creation.pdf)
 - [Lesson Plan (DOCX)](courseware/LP-Agentic%20AI%20for%20Video%20Creation.docx) · [PDF](courseware/LP-Agentic%20AI%20for%20Video%20Creation.pdf)
 

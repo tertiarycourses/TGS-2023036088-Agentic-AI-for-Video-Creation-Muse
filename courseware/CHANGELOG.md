@@ -1,5 +1,12 @@
 # Courseware Changelog
 
+## v7.2 - 29 November 2026 — Meta Muse edition
+
+- Topic 2 adds the job transformation demo, taken from TGS-2023037472 Business Innovation v67: Tertiary Courses' seven-Short series *From Programmer to Manager of 10 AI Agents* (Episodes 1, 4 and 7 play in the slide), the two three-panel character sheets (the programmer, the HR manager), and the prompt behind the series with the lines Muse needs (9:16, the snapshot chain, an exact clip count). The series' YouTube titles and ids were checked on 29 Nov 2026.
+- Lab 7 becomes **Your Own Series in Muse, Sheets to Upload**. Learners make two character sheets, design a 3-5 episode series plan, shoot one clip per episode chained to the sheets (Episode 1 first, then the rest in one batch), cut the series into EP02_v1.mp4 (still the PP Task 3 file), publish it privately and write the adoption plan. New series brief template and a worked example built on the programmer series, with its two sheets.
+- Assessment papers unchanged: WA v11 and PP v12, checksums verified. The owner chose to keep the multi-screenshot PP design, recorded in `assessment/owner_waivers.txt`.
+- Deck 185 slides; real PowerPoint CLEAN.
+
 ## v7.1 - 29 November 2026 — Meta Muse edition
 
 - Assessment: the Practical Performance paper now names the Muse tools and the evidence the Muse labs produce (PP v12, Muse edition); same tasks and A1-A7. The written assessment is unchanged.

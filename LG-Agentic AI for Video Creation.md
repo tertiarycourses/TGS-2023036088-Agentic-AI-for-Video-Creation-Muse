@@ -1,6 +1,6 @@
 # Agentic AI for Video Creation — Learner Guide
 
-TGS-2023036088 · Version 7.1 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
+TGS-2023036088 · Version 7.2 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
 
 ## How to Use This Guide
 
@@ -28,7 +28,7 @@ Over two days you build the studio in Meta Muse and take the series from an idea
 - Set up — Muse with seven video skills and a project folder; LahLah Video (Lab 1)
 - Plan — Muse writes the story, storyboard and plan; you approve (Labs 2-3)
 - Make — Muse makes the sheets and clips; you cut in Muse or LahLah Video (Labs 4-5)
-- Scale — a compliance skill, then your own short film from idea to a private upload (Labs 6-7)
+- Scale — a compliance skill, then your own 3-5 episode series from two character sheets to a private upload (Labs 6-7)
 
 ## About This Course
 
@@ -1064,7 +1064,7 @@ Episode 1 exists on paper — fully planned.
 
 ## Topic 2 — AI-Assisted Video Editing, Storytelling and Quality Assurance
 
-Slides 97–142 · LU2 · **LO2:** Assess edited footage to enhance storytelling and ensure technical compliance.
+Slides 97–146 · LU2 · **LO2:** Assess edited footage to enhance storytelling and ensure technical compliance.
 
 **Knowledge:** K2 — Types of solutions to rectify quality issues; K3 — Parameters to assess video quality
 
@@ -1104,6 +1104,69 @@ If it appears twice, it gets a sheet. muse-reference-sheets builds each one once
 - **Places: empty and three-quarter** — A wide view that shows the layout. Say what must not be there: Muse adds furniture.
 - **Props: every state** — The blue tin closed, open, envelopes out, the dent up close. Labels go on in the edit.
 - **Chained, not saved** — Muse has no character library. Each sheet is attached and its snapshot_id resumed, Episode 1 to 9.
+
+#### One Programmer, Ten AI Agents: a Series in Seven Shorts
+
+From Programmer to Manager of 10 AI Agents is a seven-episode series of YouTube Shorts by Tertiary Courses about a job transformation. A programmer finds that AI now writes his code, falls behind on a project, leads the AI transformation and ends up managing ten AI agents: his job moves from doing the work to owning it. Watch it as an editor. The same two people appear in every episode, so hold Episode 7 next to Episode 1 and check the face, the glasses, the hair and the clothes. That consistency is what a series needs and what a video model does not give you by itself. The episodes are: Ep 1 The Programmer Who Stopped Writing Code (https://www.youtube.com/shorts/zRjSqhBaucw); Ep 2 Project Behind Schedule! (https://www.youtube.com/shorts/PLXbI72FX-Y); Ep 3 Leading the AI Transformation! (https://www.youtube.com/shorts/QT90juG5Gxs); Ep 4 Promoted to Manager of AI Agents! (https://www.youtube.com/shorts/q3kciLYX7bk); Ep 5 Is It True? Programmer Now Manages AI Agents (https://www.youtube.com/shorts/jnRtf9zXYik); Ep 6 One Programmer, Ten AI Agents! (https://www.youtube.com/shorts/YyrjV_FAfJo); Ep 7 AI Transformation Success! (https://www.youtube.com/shorts/z5-33-dSYtc). The full playlist is https://www.youtube.com/playlist?list=PLPdI2fYP86Pg. The story is fiction made for Tertiary Courses; the people are not real employees.
+
+AI takes his code, his project slips, he leads the change and ends up managing ten agents. Watch the face, not just the plot.
+
+- **Ep 1 · He Stops Coding** — HR tells him he no longer needs to write code. Watch: https://www.youtube.com/shorts/zRjSqhBaucw
+- **Ep 4 · Manager of Agents** — Three episodes on: same glasses, same polo? Watch: https://www.youtube.com/shorts/q3kciLYX7bk
+- **Ep 7 · Success** — The finale. Hold it next to Episode 1. Watch: https://www.youtube.com/shorts/z5-33-dSYtc
+
+Tertiary Courses, "From Programmer to Manager of 10 AI Agents", 7 YouTube Shorts: https://www.youtube.com/playlist?list=PLPdI2fYP86Pg. Fictional story. Click Enable Content, then click a video in Slide Show.
+
+#### Lock the Look First: Two Sheets, Seven Episodes
+
+The series was built on two character sheets, one for the programmer and one for the HR manager. Each sheet has three panels on a plain grey background: the full body without the head, the back, and a close-up of the face. Leaving the head off the body panel means each sheet holds exactly one face, so the model never has to choose between two. In Muse there is no character library: you approve a sheet once, note its snapshot_id, and resume every key frame of every episode from it. The sheet prompt is: Create a character sheet of [name, role]: [age, look, hair, clothes]. Three panels on a plain grey background: 1 full body without the head, 2 the back, 3 a close-up of the face. Run it once for each character before you write a single episode.
+
+Three panels per character held the series together. In Muse, approve each sheet once and chain every frame to it.
+
+![Figure](courseware/assets/lg/programmer-sheet.jpg)
+![Figure](courseware/assets/lg/hr-manager-sheet.jpg)
+
+- **The programmer** — Early 30s, Singaporean Chinese, short black hair, black rectangular glasses, navy polo and jeans.
+- **The HR manager** — Mid 40s, Singaporean Chinese, shoulder-length black hair, navy blazer and white blouse.
+
+Tip: Body without the head, the back, the face: one face per sheet, so Muse never has two faces to choose from.
+
+#### One Prompt, Two Sheets, Episodes That Match
+
+The prompt behind the first two episodes was short: two one-line scenes and one instruction to use the two character sheets so the clips match. For Muse you add what our tests showed it needs: the size in words (vertical 9:16, because Muse Video has no size setting), one key frame per episode resumed from the sheets' snapshot_ids, a stop for your approval, and the exact number of clips, because Muse may otherwise make extras. Each episode is one clip of about ten seconds; Muse makes up to six clips in one message, so a five-episode series fits in one batch after Episode 1 is approved.
+
+The prompt behind Episodes 1 and 2, then the four lines Muse needs: the size, the sheets, the chain and how many clips.
+
+**PROMPT — the series prompt, set up for Muse**
+
+```
+Create two video episodes, vertical 9:16, about 10 s each.
+Ep 1: A Singaporean Chinese programmer codes hard in his
+  cubicle. The HR manager walks in and tells him he no longer
+  needs to write code. He looks shocked.
+Ep 2: The HR manager brings him to a bright new office and
+  says he will now manage 10 staff. He asks who they are. She
+  opens his computer and 10 AI agents fly out of the screen.
+Use the two attached character sheets (full body without
+head, back, close-up face) so both clips are consistent.
+Muse: one key frame per episode, resumed from the sheets'
+snapshot_ids. Stop for my approval, then make exactly two
+clips, each from its own key frame.
+```
+
+#### Your Turn in Lab 7: Design a Series of Your Own
+
+In the Lab 7 capstone you design and make a series of your own in Muse with the same recipe. Pick two recurring characters; a job transformation works well, such as a person whose routine task moves to an AI agent, and their manager. Make one three-panel character sheet for each and approve them. Design 3 to 5 episodes, each with one action, one spoken line and a turn that pulls the viewer to the next: today's job, the agent arrives, the person owns the work. Make Episode 1 first and check the faces against the sheets, then make the rest in one batch. Cut all the episodes in order with a title card for each and export the series as EP02_v1.mp4, the video PP Task 3 asks you to upload. Use fictional people only.
+
+Same recipe, your characters. Two sheets first, then 3 to 5 one-clip episodes, all chained to the sheets.
+
+1. **Pick two characters** — A job transformation works well: the person whose routine task moves to an AI agent, and their manager.
+1. **Make two sheets** — Run the sheet prompt once per character in Muse. Approve each and note its snapshot_id.
+1. **Design 3-5 episodes** — One action, one spoken line and one turn per episode. Today's job, the agent arrives, they own the work.
+1. **Shoot Episode 1, then the rest** — Check the faces against the sheets, then batch the other episodes: Muse makes up to 6 clips a message.
+1. **Cut the series** — All episodes in order with a title card each, exported as EP02_v1.mp4 for PP Task 3.
+
+Tip: Fictional people only: no real colleagues' faces, names or company data.
 
 #### Camera Moves That Change the Feeling
 
@@ -1257,13 +1320,13 @@ Six habits that turn usage into a usable cut.
 
 **You'll produce:** kopi-coins-ep01/ with sheets, key frames and clips named by shot ID, status.md with every snapshot_id, and edit/lahlah-edit.json, captions.srt and a hand-off ZIP in your Library
 
-**Agent:** Muse — Muse Image and Muse Video, with the video-script, muse-reference-sheets, storyboard and muse-video skills  ·  **Time:** 75 min  ·  **K & A:** K2, A4 (preparation)  ·  **Slides:** 110–117
+**Agent:** Muse — Muse Image and Muse Video, with the video-script, muse-reference-sheets, storyboard and muse-video skills  ·  **Time:** 75 min  ·  **K & A:** K2, A4 (preparation)  ·  **Slides:** 114–121
 
 **Lab folder:** labs/lab-04-create-episode-1-in-muse/ — assets/scene-prompts-ep01.pdf, assets/cinematic-effects-cheatsheet.pdf, assets/usage-plan-template.csv, assets/sample/lahlah-edit.json, assets/sample/captions.srt, assets/sample/status-table.pdf
 
 ![Figure](courseware/assets/lg/lab-04-workflow.png)
 
-Figure — Lab 4 workflow (slide 111)
+Figure — Lab 4 workflow (slide 115)
 
 **Why each step matters**
 
@@ -1383,7 +1446,7 @@ The OGs is a 4 minute 41 second AI music video in which ten figures from Chinese
 
 A 4:41 AI music video: ten performers, about 100 cuts, one room. Made on LibTV (its on-screen credit). Here is how you would rebuild it in Muse.
 
-**Watch:** 过来人 The OGs — AI music video — https://youtu.be/eKynQcweb7M
+**Watch in class:** 过来人 The OGs — AI music video (YouTube, played from the slides)
 
 Video: 喆FILM. Analysis: The MacDoctor teardown, 6 Nov 2026. Click Enable Content, then click the video in Slide Show.
 
@@ -1573,13 +1636,13 @@ ffmpeg -i EP01_v1.mp4 -af loudnorm=print_format=summary -f null -
 
 **You'll produce:** EP01_v1.mp4 and EP01_v2.mp4, a story review, a QC report with measured values, and a fix log
 
-**Agent:** Muse — the video-edit skill on Muse's own computer, or LahLah Video on your laptop  ·  **Time:** 60 min  ·  **K & A:** K2, K3, A4, A5  ·  **Slides:** 134–141
+**Agent:** Muse — the video-edit skill on Muse's own computer, or LahLah Video on your laptop  ·  **Time:** 60 min  ·  **K & A:** K2, K3, A4, A5  ·  **Slides:** 138–145
 
 **Lab folder:** labs/lab-05-edit-review-and-refine/ — assets/mock-clips/S01-SH01.mp4, assets/mock-clips/S02-SH01.mp4, assets/mock-clips/S03-SH01.mp4, assets/mock-clips/S04-SH01.mp4, assets/mock-clips/S05-SH01.mp4, assets/mock-clips/S06-SH01.mp4, assets/mock-clips/music-bed.mp3, assets/mock-clips/lahlah-edit.json, assets/mock-clips/captions.srt, assets/voice-commands.pdf, assets/story-review-template.pdf, assets/qc-checklist.pdf, assets/fix-log-template.csv, assets/sample/qc-report.pdf
 
 ![Figure](courseware/assets/lg/lab-05-workflow.png)
 
-Figure — Lab 5 workflow (slide 135)
+Figure — Lab 5 workflow (slide 139)
 
 **Why each step matters**
 
@@ -1667,11 +1730,11 @@ Episode 1 is made, reviewed and fixed.
 
 - **Made — Lab 4** — Sheets, key frames and clips in one Muse project folder, plus a hand-off ZIP.
 - **Reviewed and fixed — Lab 5** — A cut in Muse or LahLah Video, a story review, a QC report with values, three fixes and v2.
-- **Next — Topic 3** — Make it repeatable and compliant: your own skill, a remedial plan, then your own short film to upload.
+- **Next — Topic 3** — Make it repeatable and compliant: your own skill, a remedial plan, then your own series to upload.
 
 ## Topic 3 — Workflow Optimisation, Industry Compliance and Emerging Video Technologies
 
-Slides 143–174 · LU3 · **LO3:** Develop remedial actions to ensure industry compliance and facilitate the adoption of new technologies in visual editing.
+Slides 147–179 · LU3 · **LO3:** Develop remedial actions to ensure industry compliance and facilitate the adoption of new technologies in visual editing.
 
 **Knowledge:** K4 — Industry quality standards; K5 — Technologies that improve efficiency and quality of video edits
 
@@ -1818,13 +1881,13 @@ Tip: The last step is what makes a studio better: fix the process, not just the 
 
 **You'll produce:** kopi-compliance-review skill installed; a compliance report for EP01_v2; a remedial action plan; EP01_v3
 
-**Agent:** Muse — your own skill: kopi-compliance-review  ·  **Time:** 60 min  ·  **K & A:** K4, A6  ·  **Slides:** 153–158
+**Agent:** Muse — your own skill: kopi-compliance-review  ·  **Time:** 60 min  ·  **K & A:** K4, A6  ·  **Slides:** 157–162
 
 **Lab folder:** labs/lab-06-compliance-skill-and-remedial-actions/ — assets/skills/kopi-compliance-review.zip, assets/standards.pdf, assets/episode-01-v2-notes.pdf, assets/remedial-action-template.csv, assets/sample/compliance-report.pdf
 
 ![Figure](courseware/assets/lg/lab-06-workflow.png)
 
-Figure — Lab 6 workflow (slide 154)
+Figure — Lab 6 workflow (slide 158)
 
 **Why each step matters**
 
@@ -1938,91 +2001,104 @@ Track these weekly during the pilot. Decide with numbers.
 | First-pass compliance | Episodes passing review first time. | 80% or more. |
 | Audience response | Completion rate, saves and shares. | At or above the baseline. |
 
-### Lab 7 — Mini Capstone: Your Own Short Film, Idea to Upload
+### Lab 7 — Mini Capstone: Your Own Series in Muse, Sheets to Upload
 
-**The story so far:** Priya hands you the studio for an hour: make any short film you like (a micro-drama, an ad, a music clip, a family story) from idea to a private upload, then write the plan that makes this way of working stick. The one-clip Muse demo is the worked example.
+**The story so far:** Priya wants a second series for the channel, designed by you: two recurring characters, 3 to 5 short episodes, one look from the first to the last. A job transformation, like the programmer series in Topic 2, works well; any story with two characters will do. Take it from idea to a private upload in an hour, then write the plan that makes this way of working stick.
 
-**Goal:** Prove you can run the whole pipeline on a story of your own: approve the board, generate within a limit, cut, check, publish privately with the AI label on, and plan the adoption with your own numbers.
+**Goal:** Prove you can run the whole pipeline on a series of your own: lock two characters in sheets, design every episode, generate within a limit, cut, check, publish privately with the AI label on, and plan the adoption with your own numbers.
 
-**You'll produce:** Side chat and folder "Capstone – [FILM TITLE]"; your film exported as EP02_v1.mp4 (the video PP Task 3 asks you to upload); a private or draft upload with the AI label on; an adoption plan
+**You'll produce:** Side chat "Capstone – [SERIES TITLE]"; two approved sheets; a 3-5 episode plan; the series cut as EP02_v1.mp4 (for PP Task 3); a private upload with the AI label on; an adoption plan
 
-**Agent:** Muse — all skills, Muse Image and Video, the cut on Muse's computer or in LahLah Video, platform-publish  ·  **Time:** 55 min  ·  **K & A:** K5, A7  ·  **Slides:** 163–169
+**Agent:** Muse — all skills, Muse Image and Video, the cut on Muse's computer or in LahLah Video, platform-publish  ·  **Time:** 55 min  ·  **K & A:** K5, A7  ·  **Slides:** 167–174
 
-**Lab folder:** labs/lab-07-mini-capstone-your-own-short-film/ — assets/short-film-brief-template.pdf, assets/project-capstone-setup.pdf, assets/publish-checklist.pdf, assets/adoption-plan-template.pdf, assets/sample/short-film-brief.pdf, assets/sample/upload-plan.pdf, assets/sample/adoption-plan.pdf, assets/optional/episode-02-brief.pdf
+**Lab folder:** labs/lab-07-mini-capstone-your-own-series-in-muse/ — assets/series-brief-template.pdf, assets/project-capstone-setup.pdf, assets/publish-checklist.pdf, assets/adoption-plan-template.pdf, assets/sample/series-brief.pdf, assets/sample/character-sheets/programmer-sheet.jpg, assets/sample/character-sheets/hr-manager-sheet.jpg, assets/sample/upload-plan.pdf, assets/sample/adoption-plan.pdf, assets/optional/episode-02-brief.pdf
 
 ![Figure](courseware/assets/lg/lab-07-workflow.png)
 
-Figure — Lab 7 workflow (slide 164)
+Figure — Lab 7 workflow (slide 168)
 
 **Why each step matters**
 
-- This lab is the whole course in one hour on a story you chose: idea, prompt, story, storyboard, script, Muse Image and Video, edit, review, publish. The skills carry the know-how, so each step is one prompt.
-- Keep it small. Two to four shots of about ten seconds, one location, two characters at most. The worked example is one sheet, one key frame and one clip, cut to 12 seconds.
-- Your film is the evidence for PP Task 3: export it as EP02_v1.mp4 and keep the screenshot of the private upload settings with the AI label on.
+- This lab is the whole course in one hour on a series you designed: two characters, 3 to 5 episodes, from sheets to a private upload. The skills carry the know-how, so each step is one prompt.
+- Lock the look before the story moves. Muse redraws a person in every picture. One three-panel sheet per character (the body without the head, the back, the face), approved once and resumed by snapshot_id, keeps the face, hair and clothes the same from Episode 1 to the last. Two sheets carried the programmer series through seven Shorts.
+- Design every episode before you make one. The series plan gives each episode one action, one spoken line and a turn that pulls the viewer to the next. For a job transformation: today's job, the agent arrives, the person sets the goal and checks the work.
+- Keep it small. Two characters, one or two locations, one clip of about ten seconds per episode: 30 to 50 seconds in all. Muse makes up to six clips in one message, so every episode after the first fits in one batch.
+- Your series cut is the evidence for PP Task 3: export it as EP02_v1.mp4 and keep the screenshot of the private upload settings with the AI label on.
 - platform-publish prepares everything a platform asks for: export settings, title, description, hashtags, a cover prompt and the AI disclosure. It never posts, and Muse asks for your approval before any action on a connected account.
-- Adopting a new technology (A7) means people use it well, not that it is installed. Measure a baseline, run a small pilot, train, govern (clip limits, stills before clips, approval gates, the compliance skill, what Muse may connect to), then decide with numbers.
+- Adopting a new technology (A7) means people use it well, not that it is installed. Measure a baseline, run a small pilot, train, govern (clip limits, sheets and stills before clips, approval gates, the compliance skill, what Muse may connect to), then decide with numbers.
 
 **Step-by-step**
 
-1. **Pitch your film** — Any story you like, 20-40 seconds, 2-4 shots of about 10 s, fictional people only. Fill short-film-brief-template.pdf.
-1. **New side chat and folder** — Open a side chat "Capstone – [FILM TITLE]"; set up the folder from project-capstone-setup.pdf.
-1. **Idea to approved board** — Prompt A chains storytelling and storyboard: three loglines, then the brief, asset bible and board. Approve it.
-1. **Cast, then shoot** — Prompt B: sheets, key frames chained by snapshot_id, the opening clip first, then the rest within your clip limit.
-1. **Cut and export** — The video-edit skill, in Muse or LahLah Video: captions, music under the voices, end card, AI label; export EP02_v1.mp4.
-1. **Check, publish privately, plan** — Run kopi-compliance-review, then Prompt C (platform-publish, Private or draft) and Prompt D (adoption plan).
+1. **Pitch your series** — Two recurring characters, 3-5 episodes of one clip each (about 10 s), fictional people only. Fill series-brief-template.pdf.
+1. **New side chat and folder** — Open a side chat "Capstone – [SERIES TITLE]"; set up the folder from project-capstone-setup.pdf.
+1. **Lock the look** — Prompt A: one three-panel character sheet per character. Approve each; Muse notes its snapshot_id.
+1. **Design the episodes** — Prompt B: three series loglines, then the series plan and one key frame per episode, chained to the sheets. Approve.
+1. **Shoot every episode** — Prompt C: Episode 1 first; check the faces against the sheets; then the rest in one batch, within your clip limit.
+1. **Cut and export** — The video-edit skill: episodes in order, a title card each, captions, AI label; export EP02_v1.mp4.
+1. **Check, publish privately, plan** — Run kopi-compliance-review, then Prompt D (platform-publish, Private or draft) and Prompt E (adoption plan).
 
-**PROMPT A — your idea to an approved storyboard**
+**PROMPT A — two character sheets (muse-reference-sheets)**
+
+> Use the muse-reference-sheets skill.
+
+> My series "[SERIES TITLE]" has two recurring characters:
+> 1. [NAME, ROLE]: [age, look, hair, clothes]
+> 2. [NAME, ROLE]: [age, look, hair, clothes]
+
+> One character sheet each. Three panels on a plain grey background: 1 full body without the head, 2 the back, 3 a close-up of the face. Exactly one face per sheet. Show me each sheet and stop for my approval. Then save both in sheets/ and note each snapshot_id in status.md.
+
+**PROMPT B — design the episodes**
 
 > Use the storytelling skill, then the storyboard skill.
 
-> My short film: [ONE-LINE IDEA]. Genre [GENRE], for [PLATFORM], vertical 9:16, [LENGTH: 20-40] seconds, [2-4] shots of about 10 s, fictional characters only: [WHO].
+> My series: [ONE-LINE IDEA]. Genre [GENRE], for [PLATFORM], vertical 9:16, [3-5] episodes, one clip of about 10 s each, with the two approved characters only.
 
-> Give me three loglines and stop. After I pick one, write the brief, the asset bible (characters, location, props) and the storyboard page marked DRAFT, then stop for my approval.
+> Give me three series loglines and stop. After I pick one, write the series plan: for each episode a title, one line of action, the spoken line in quotes with the speaker named, and the turn that pulls viewers to the next episode. Then one key frame per episode, resumed from the sheets' snapshot_ids. Mark it DRAFT and stop for my approval.
 
-**PROMPT B — cast, then shoot within a limit**
+**PROMPT C — shoot every episode within a limit, then cut**
 
-> Use the video-script skill on the approved storyboard, then the muse-video skill.
+> Use the video-script skill on the approved series plan, then the muse-video skill.
 
-> 1. The muse-reference-sheets skill: one sheet per character (one face), the location (empty) and the key prop; I approve each. Then one key frame per shot, chained by snapshot_id.
-> 2. Make the opening clip first and stop so I can listen; put each spoken line in quotes with the speaker named.
-> 3. On my OK, make the other clips from their key frames.
+> 1. Make Episode 1's clip from its key frame and stop, so I can check the faces against the sheets and listen.
+> 2. On my OK, make the other episodes in one batch, each from its own approved key frame. Say exactly how many clips.
 
-> Hard limit: [CLIP_LIMIT] clips in total; ask before each batch. Folder: capstone-[film-title]/. Finish with status.md, lahlah-edit.json (fps from ffprobe) and captions.srt. Then use the video-edit skill to cut EP02_v1.mp4 and send it here.
+> Hard limit: [CLIP_LIMIT] clips in total; ask before each batch. Folder: capstone-[series-title]/. Finish with status.md, lahlah-edit.json (fps from ffprobe) and captions.srt. Then use the video-edit skill to cut the episodes in order, a title card for each, into EP02_v1.mp4 and send it here.
 
-**PROMPT C — publish privately (platform-publish skill)**
+**PROMPT D — publish privately (platform-publish skill)**
 
-> Use the platform-publish skill for EP02_v1 ("[FILM TITLE]") on [PLATFORM].
+> Use the platform-publish skill for EP02_v1 ("[SERIES TITLE]") on [PLATFORM].
 
 > Give me: export settings, a title under 60 characters, a description with the AI disclosure, five hashtags, a cover prompt, and the exact clicks to switch on the AI-content label. The upload stays Private (YouTube) or a draft (TikTok). Do not publish or post anything yourself.
 
-**PROMPT D — adoption plan**
+**PROMPT E — adoption plan**
 
 > Write an adoption plan for running Kopi & Coins on Muse and LahLah Video.
 
-> Use my numbers: Episode 1 took [HOURS] hours, [IMAGES] images and [CLIPS] clips; my capstone film took [HOURS] hours, [IMAGES] images and [CLIPS] clips; fixing things in stills first saved about [SAVED] clips.
+> Use my numbers: Episode 1 took [HOURS] hours, [IMAGES] images and [CLIPS] clips; my capstone series of [N] episodes took [HOURS] hours, [IMAGES] images and [CLIPS] clips; fixing faces in the sheets and stills first saved about [SAVED] clips.
 
-> Sections: baseline; a 4-week pilot (scope, team); at least four metrics with targets; training and support; governance (clip limits, stills-before-clips rule, approval gates, the compliance skill, AI labels, what Muse may connect to and who may publish); the decision point to scale, adjust or stop.
+> Sections: baseline; a 4-week pilot (scope, team); at least four metrics with targets; training and support; governance (clip limits, sheets-and-stills-before-clips rule, approval gates, the compliance skill, AI labels, what Muse may connect to and who may publish); the decision point to scale, adjust or stop.
 
 **Check your work**
 
-- ☐  Your capstone side chat and folder hold the brief, the approved storyboard and the approved script.
-- ☐  Sheets approved and every clip resumed from an approved key frame, within your clip limit.
-- ☐  EP02_v1.mp4 exported: your film, 9:16, captions on, AI label on the end card.
+- ☐  Your capstone side chat and folder hold the series brief, two approved character sheets with their snapshot_ids and the approved series plan.
+- ☐  Every episode clip was resumed from an approved key frame, shows the same faces as the sheets and stays within your clip limit.
+- ☐  EP02_v1.mp4 exported: all 3-5 episodes in order, 9:16, captions on, AI label on the end card.
 - ☐  The compliance review shows no high-risk findings.
 - ☐  A screenshot shows the private or draft upload with the AI label switched on.
 - ☐  The adoption plan has a baseline, a pilot, four metrics with targets, governance and a decision point.
 
 **If it goes wrong**
 
-- **Out of weekly usage** — Keep the approved key frames and use the mock clips from Lab 5 for missing shots; the pipeline is the evidence.
-- **Stuck for an idea** — Remake a family memory, a product you love, or a 20-second twist on a proverb. Or make Episode 2 of Kopi & Coins.
-- **No TikTok or YouTube account** — Show the upload plan from Prompt C and a screenshot of the settings page; do not create accounts in class.
+- **A face drifts between episodes** — Remake that episode's key frame resumed from the sheet's snapshot_id, then remake only that clip.
+- **Out of weekly usage** — Keep the approved sheets and key frames and use the mock clips from Lab 5 for missing episodes; the pipeline is the evidence.
+- **Stuck for an idea** — Film a job transformation: a role whose routine task moves to an AI agent, and the work the person owns now. Or make Kopi & Coins Episode 2.
+- **No TikTok or YouTube account** — Show the upload plan from Prompt D and a screenshot of the settings page; do not create accounts in class.
 
 **Stretch**
 
-- Ask Muse to turn your film into episode 1 of a series: three more loglines and a clip budget per episode.
+- Ask Muse for season two: three more episode lines that reuse the same two sheets, and a clip budget per episode.
 
-Small and finished beats big and broken. Three good clips and a clean upload are the capstone.
+Two good sheets make every episode easier. Fix a face in the sheet or the key frame, never by remaking clips.
 
 ### Key ideas: the ethics of GenAI video
 
@@ -2037,7 +2113,7 @@ Four numbers behind the ethics of GenAI video. Every clip you generate sits on t
 - **700× — Energy of one 5-second clip.** About 3.4 million joules: 700 times a high-quality AI image, or a microwave running for over an hour. (MIT Technology Review, May 2025)
 - **3 — Studios suing Midjourney.** Disney and Universal in June 2025 ("a bottomless pit of plagiarism"), then Warner Bros. Discovery over Superman and Batman. (CNBC, Jun 2025; AP, Sept 2025)
 
-Tip: Your capstone film already made these choices: whose face, whose style, how many drafts, and whether the label is on.
+Tip: Your capstone series already made these choices: whose face, whose style, how many drafts, and whether the label is on.
 
 #### Seven Lines Your Studio Never Crosses
 
@@ -2062,7 +2138,7 @@ The core ethical issues of GenAI video, each with a real case and the rule you f
 Your studio now plans, shoots, checks and publishes. You approve.
 
 - **Repeatable — Lab 6** — Your own compliance skill, a remedial plan and a v3 that passes.
-- **Published — Lab 7** — Your capstone short film, from idea to a private upload with the AI label on, in one session.
+- **Published — Lab 7** — Your own series: two character sheets, 3-5 episodes, a private upload with the AI label on, in one session.
 - **Adopted** — An adoption plan with a baseline, a pilot, metrics and governance.
 - **Accountable** — Seven studio rules: consent, copyright, deepfakes, jobs, bias, energy and the AI label.
 
@@ -2074,7 +2150,7 @@ Two days, one Muse studio, one series.
 
 1. **Plan · LO1** — Skills, side chat and project folder set up; brief, script, script review, approved storyboard, standards, work plan.
 1. **Make · LO2** — Muse clips from approved key frames; a cut in Muse or LahLah Video; story and technical review; v2.
-1. **Scale · LO3** — A compliance skill and remedies; your own short film end to end, published privately; an adoption plan.
+1. **Scale · LO3** — A compliance skill and remedies; your own 3-5 episode series end to end, published privately; an adoption plan.
 
 ## Quick Command Reference
 
